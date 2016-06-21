@@ -8,4 +8,4 @@
    Measures the distances in all directions
 
 
-For a setup guide for the pi see [raspberry pi setup] (../hardware Setup - pi).
+For a setup guide for the pi see [raspberry pi setup] (../wiki/hardware-Setup---pi).
