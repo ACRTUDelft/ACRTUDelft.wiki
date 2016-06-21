@@ -5,8 +5,8 @@ This is the WIKI of the Autonomous Cleaning Robot (ACR) project of the TU Delft.
  The goal of the project is to create a autonomous vehicle that is in its core a moving bin. For a more elaborate explanation of the project, see the [readme] (https://github.com/ACRTUDelft/ACRTUDelft/blob/master/README.md) file of this project.
 
 ## Commands ##
-- [General commands] (../Commands---General)
-- [ROS commands] (../Commands---ROS)
+- [General commands] (../wiki/Commands---General)
+- [ROS commands] (../wiki/Commands---ROS)
 
 ## Hardware Setup ##
 - Required hardware
