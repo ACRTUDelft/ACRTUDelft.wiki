@@ -9,8 +9,8 @@ This is the WIKI of the Autonomous Cleaning Robot (ACR) project of the TU Delft.
 - [ROS commands] (../wiki/Commands---ROS)
 
 ## Hardware Setup ##
-- Required hardware
-- Hardware setup guide
+- [Required hardware] (../wiki/Required-Hardware)
+- [Hardware setup guide] (../wiki/Hardware-Setup---pi)
 
 ## ROS ##
 - Channels
