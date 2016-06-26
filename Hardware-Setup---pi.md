@@ -1,5 +1,6 @@
 # Raspberry pi setup #
 
+##*NOTE: This guide is outdated and should be updated*##
 - Download the raspbian with ROS indigo [image] (http://www.mauriliodicicco.com/raspberry-pi2-ros-images/)
 - Install the image on a bootable microSD  
   login: pi  
