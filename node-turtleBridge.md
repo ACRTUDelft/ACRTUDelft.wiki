@@ -2,6 +2,7 @@
 |||
 |---|---|
 | Package | acr_debug |
+| Language | c++ |
 | Subscribed to | - `cmd_vel` |
 | Publishes on | - `turtle1/cmd_vel` |
 
