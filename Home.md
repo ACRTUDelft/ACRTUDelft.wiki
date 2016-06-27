@@ -11,11 +11,12 @@ This is the WIKI of the Autonomous Cleaning Robot (ACR) project of the TU Delft.
 ## Hardware Setup ##
 - [Required hardware] (../wiki/Required-Hardware)
 - [Hardware setup guide] (../wiki/Hardware-Setup---pi)
+- [Pin layout] (../wiki/Hardware-Setup---pin-layout)
 
 ## ROS ##
-- [Channels] (../wiki/ros---channels) [!]
-- [Packages] (../wiki/ros---packages) [!]
-- [Constants] (../wiki/ros---constants) [!]
+- [Channels] (../wiki/ros---channels)
+- [Packages] (../wiki/ros---packages)
+- [Constants] (../wiki/ros---constants)
 
 ## ACRRCApp ##
 - [ACRRCApp] (../wiki/app---main) [!]
