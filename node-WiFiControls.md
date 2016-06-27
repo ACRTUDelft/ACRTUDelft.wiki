@@ -2,6 +2,7 @@
 |||
 |---|---|
 | Package | acr_debug |
+| Language | c++ |
 | Subscribed to | |
 | Publishes on | - `cmd_vel` <br> - `sensor_module` |
 
