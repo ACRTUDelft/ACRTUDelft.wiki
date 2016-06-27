@@ -17,6 +17,7 @@ This is the WIKI of the Autonomous Cleaning Robot (ACR) project of the TU Delft.
 - [Channels] (../wiki/ros---channels)
 - [Packages] (../wiki/ros---packages)
 - [Constants] (../wiki/ros---constants)
+- [Behaviour] (../wiki/behaviour)
 
 ## ACRRCApp ##
 - [ACRRCApp] (../wiki/app---main)
