@@ -6,7 +6,7 @@ The app has two main stages in his usage. First the user needs to connect to the
 
 ## Connecting to the robot ##
 The app provides you with two ways to connect to the robot. The first is by using the IPv4-address of the robot, the second is by using a 4-digit connect code. Although the app always asks for the connect code, it is possible to type in the IPv4-address in the same field.  
-**4-digit connect code**
+**4-digit connect code**  
 The connect code is a simple way to encode the full address in 4 digits that are easier to remember and therefore more user friendly. The four digits are composed of the last part of the IP address and one checksum digit at the end. This checksum for an IP address in the form of `a.b.c.d` is calculated in the following way: `checksum = (a + 3b + c) % 10`. This gives this small code the power to verify the app is on the same network, and therefore also regenerate the full address using the first three digits and its own IP.
 
 ## Controlling the robot ##
