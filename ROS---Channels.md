@@ -13,6 +13,7 @@ Sending channels will send data to the hardware (for example to the engines), re
 - [sensor_battery] (#sensor_battery)
 - [sensor_module](#sensor_module)
 - [IR_heatmap](#IR_heatmap)
+- [udometer](#udometer)
 
 **Proces**
 - [sensor_camera] (#sensor_camera)
@@ -47,14 +48,23 @@ Message type: [geometry_msgs/Twist]
 
 ###<a name="IR_heatmap">IR_heatmap</a>###
 This channel will publish the images created by the Flir Lepton camera.  
-Message type: [sensor_msgs/Image]
+Message type: [sensor_msgs/Image]  
 - `height` = The height of the image in pixels.
 - `width` = The width of the image in pixels.
 - `encoding` = The encoding of the image (MONO8).
 - `data` = The image data.
 
+###<a name="udometer">udometer<a>###
+This channel publishes when it will start/stop raining.
+Message type: [geometry_msgs/Vector3]  
+- `x` = Current rain in mm/h.
+- `y` = Time until the weather will change.
+- `z` = Rain value after the change in mm/h
+
+
 [constants]: ../wiki/ros---constants
 
+[geometry_msgs/Vector3]: http://docs.ros.org/api/geometry_msgs/html/msg/Vector3.html
 [sensor_msgs/Image]: http://docs.ros.org/api/sensor_msgs/html/msg/Image.html
 [geometry_msgs/Twist]: http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html
 [diagnostic_msgs/KeyValue]: http://docs.ros.org/jade/api/diagnostic_msgs/html/msg/KeyValue.html
