@@ -12,6 +12,7 @@ Sending channels will send data to the hardware (for example to the engines), re
 - [sensor_ultrasonic] (#sensor_ultrasonic)
 - [sensor_battery] (#sensor_battery)
 - [sensor_module](#sensor_module)
+- [IR_heatmap](#IR_heatmap)
 
 **Proces**
 - [sensor_camera] (#sensor_camera)
@@ -44,8 +45,13 @@ Message type: [geometry_msgs/Twist]
 - `linear.x` = The linear (forward) speed of the robot.
 - `angular.z` = The angular (turning) speed of the robot, where negative values are to the right and positive values are to the left.
 
+###<a name="IR_heatmap">IR_heatmap</a>###
+This channel will publish the images created by the Flir Lepton camera.  
+Message type: [sensor_msgs/Image]
+
 [constants]: ../wiki/ros---constants
 
+[sensor_msgs/Image]: http://docs.ros.org/api/sensor_msgs/html/msg/Image.html
 [geometry_msgs/Twist]: http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html
 [diagnostic_msgs/KeyValue]: http://docs.ros.org/jade/api/diagnostic_msgs/html/msg/KeyValue.html
 [sensor_msgs/Range]: http://docs.ros.org/jade/api/sensor_msgs/html/msg/Range.html
