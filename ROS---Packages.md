@@ -1,0 +1,32 @@
+# ROS - Packages #
+The ros nodes for this project are all part of a package containing other nodes with similar uses. The packages in the project and the nodes that they contain are listed below.  
+
+## acr_debug ##
+A package containing nodes that are usefull while debugging the behaviour of the robot, but will not be used in the final product. This package contains nodes for monitoring the state of sensors and the modules, simulating sensor input and moving the turtle.
+- [WiFiControls] (../wiki/node-WiFiControls)  
+  A node that lets the [ACRRCApp] (../wiki/app---main) connect to the robot
+- [turtleBridge] (../wiki/node-turtleBridge)  
+  A node that relais messages on `cmd_vel` to `turtle1/cmd_vel`
+- [keyboard_sensors] (../wiki/node-keyboard_sensors)  
+  A node for simulating sensor input using the keyboard
+- [module_overview] (../wiki/node-module_overview)  
+  A node that displays the current state of all modules
+
+## acr_hardware ##
+A package containing all the nodes that directly communicat with the hardware. Any node outside this package should never use the wiringpi library.
+- [moduleControl] (../wiki/node-moduleControl)  
+  A node that interfaces the modules
+- [ultrasonicSensors] (../wiki/node-ultrasonicSensors)  
+  A node that sends the distances measured by all ultrasonic sensors
+- [flirLepton] (../wiki/node-flirLepton)  
+  A node that reads the image data from the flir lepton
+
+## acr_core ##
+A package containing all the nodes that create the behaviour of the robot.
+- [core] (../wiki/node-core)  
+  A node for the main behaviour (the state machine) of the robot
+
+## acr_udometer ##
+A package containing a node that can be used for rain forecasting.
+- [udometer] (../wiki/node-udometer)  
+  A node that used the Buienradar API to predict the weather
