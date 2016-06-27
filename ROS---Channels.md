@@ -48,6 +48,10 @@ Message type: [geometry_msgs/Twist]
 ###<a name="IR_heatmap">IR_heatmap</a>###
 This channel will publish the images created by the Flir Lepton camera.  
 Message type: [sensor_msgs/Image]
+- `height` = The height of the image in pixels.
+- `width` = The width of the image in pixels.
+- `encoding` = The encoding of the image (MONO8).
+- `data` = The image data.
 
 [constants]: ../wiki/ros---constants
 
