@@ -17,9 +17,9 @@ A package containing nodes that are usefull while debugging the behaviour of the
   A node that displays the battery charge
 
 This package also includes the following launch profiles:
-- `display.launch`
+- `display.launch`  
   Launches all display nodes from this package
-- `turtle.launch`
+- `turtle.launch`  
   Launches the turtle node and the turtleBridge
 
 ## acr_hardware ##
