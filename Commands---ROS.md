@@ -25,3 +25,4 @@
 |`rosnode list` | List active nodes |
 |`rosnode info <NODE>` | Show node information |
 |`rosrun turtlesim turtlesim_node` |  Start the turtle |
+|`roslaunch <PKG> <LAUNCH_FILE>`| Run a launch profile the given package <br> *Do not forget to add the `.launch`-suffix to the file name* |
