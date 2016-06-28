@@ -9,9 +9,18 @@ A package containing nodes that are usefull while debugging the behaviour of the
   A node that relais messages on `cmd_vel` to `turtle1/cmd_vel`
 - [keyboard_sensors] (../wiki/node-keyboard_sensors)  
   A node for simulating sensor input using the keyboard
-- [module_overview] (../wiki/node-module_overview)  
+- [module_display] (../wiki/node-module_display)  
   A node that displays the current state of all modules
+- [ultrasonic_display] (../wiki/node-ultrasonic_display)
+  A node that displays the measurements of all ultrasonic sensors
+- [battery_display] (../wiki/node-battery_display)
+  A node that displays the battery charge
 
+This package also includes the following launch profiles:
+- `display.launch`
+  Launches all display nodes from this package
+- `turtle.launch`
+  Launches the turtle node and the turtleBridge
 ## acr_hardware ##
 A package containing all the nodes that directly communicat with the hardware. Any node outside this package should never use the wiringpi library.
 - [moduleControl] (../wiki/node-moduleControl)  
