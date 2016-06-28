@@ -11,9 +11,9 @@ A package containing nodes that are usefull while debugging the behaviour of the
   A node for simulating sensor input using the keyboard
 - [module_display] (../wiki/node-module_display)  
   A node that displays the current state of all modules
-- [ultrasonic_display] (../wiki/node-ultrasonic_display)
+- [ultrasonic_display] (../wiki/node-ultrasonic_display)  
   A node that displays the measurements of all ultrasonic sensors
-- [battery_display] (../wiki/node-battery_display)
+- [battery_display] (../wiki/node-battery_display)  
   A node that displays the battery charge
 
 This package also includes the following launch profiles:
