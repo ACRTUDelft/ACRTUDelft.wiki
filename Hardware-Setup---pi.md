@@ -29,7 +29,7 @@
 
 ### Install the dependencies ###
 - cUrl
- - `sudo apt-get install libcurl4-openssl-dev`
+ - `sudo apt-get install libcurlpp-dev`
 - WiringPi
  - `mkdir  ~/.wiringPi/`
  - `cd ~/.wiringPi/`
