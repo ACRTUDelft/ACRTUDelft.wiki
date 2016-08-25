@@ -1,15 +1,16 @@
 # Raspberry pi setup #
 
-##*NOTE: This guide is outdated and should be updated*##
-- Download the raspbian with ROS indigo [image] (http://www.mauriliodicicco.com/raspberry-pi2-ros-images/)
-- Install the image on a bootable microSD  
-  login: pi  
-  password: raspberry
+##*NOTE: This guide does not include the installation of opencv tools and should be updated*##
+- download the raspbian [image] (https://www.raspberrypi.org/downloads/raspbian/)
 
-### Set raspi-config settings ###
+### Set raspi-config settings and swap size ###
 - `sudo raspi-config`
 - Change the keyboard layout (if needed, default is UK) in Localization.
 - Enable ssh, spi and i2c in the advanced settings.
+- Expand the file system to fully use the sd-card
+- `<Finish>` to close the config utility
+- `sudo nano  /etc/dphys-swapfile`
+- change `CONF_SWAPSIZE=100` to a higher value (1024 works for sure, 512 gave some issues)
 - reboot `sudo reboot`
 
 ### (optional) Setup the vnc server ###
@@ -29,17 +30,12 @@
 ### Install the dependencies ###
 - cUrl
  - `sudo apt-get install libcurl4-openssl-dev`
-- common_msgs: 
- - `cd ~/ros_from_sources`
- - `rosinstall_generator common_msgs --rosdistro indigo --deps --wet-only --exclude roslisp --tar > indigo-custom_ros.rosinstall`
- - `wstool merge -t src indigo-custom_ros.rosinstall`
- - `wstool update -t src`
- - `rosdep install --from-paths src --ignore-src --rosdistro indigo -y -r --os=debian:jessie`
- - `sudo ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release --install-space /opt/ros/indigo`
- - `rosdep install` (ignore errors)
- - `sudo pip install -U catkin_pkg`
- - `catkin_make_isolated`
-- `sudo reboot`
+
+### Install ROS ###
+- Follow the steps for installing ROS [here] (http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi)
+ - Use the commands for `Raspbian Jessie`
+ - In step 3.1, install the `robot` installation instead of `ROS-Comm` or `Desktop` as described in the blue box.
+ - In step 3.2.1, skip all the dependencies but install the [patch] (https://groups.google.com/forum/#!msg/ros-sig-embedded/26XlDtZhyNs/OexZAx6BCBcJ) (scroll down in the thread for instructions on how to apply the patch) linked below `collada-dom-dev`.
 
 ### Build the workspace ###
 - `cd ~/ACRTUDelft/catkin_ws`
