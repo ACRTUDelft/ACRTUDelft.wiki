@@ -24,8 +24,8 @@
  - `sudo apt-get install geany`
 
 ### Clone the repository ##
-- `cd ~'
-- `git clone https://github.com/ACRTUDelft/ACRTUDelft.git'
+- `cd ~`
+- `git clone https://github.com/ACRTUDelft/ACRTUDelft.git`
 
 ### Install the dependencies ###
 - cUrl
