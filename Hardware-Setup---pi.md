@@ -30,6 +30,15 @@
 ### Install the dependencies ###
 - cUrl
  - `sudo apt-get install libcurl4-openssl-dev`
+- WiringPi
+ - `mkdir  ~/.wiringPi/`
+ - `cd ~/.wiringPi/`
+ - `git clone git://git.drogon.net/wiringPi`
+ - `cd wiringPi`
+ - `git pull origin`
+ - `./build`
+ - `sudo pip install wiringpi2`
+ - test installation using `gpio readall`
 
 ### Install ROS ###
 - Follow the steps for installing ROS [here] (http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi)
