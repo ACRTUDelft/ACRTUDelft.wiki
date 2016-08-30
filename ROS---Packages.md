@@ -30,7 +30,7 @@ A package containing all the nodes that directly communicat with the hardware. A
   A node that sends the distances measured by all ultrasonic sensors
 - [flirLepton] (../wiki/node-flirLepton)  
   A node that reads the image data from the flir lepton
-- [engineControl] (../wiki/node-engineControl)
+- [engineControl] (../wiki/node-engineControl)  
   A node that drives the engines from Geometry/Twist messages
 
 ## acr_core ##
