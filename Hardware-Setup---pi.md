@@ -46,6 +46,8 @@
  - In step 3.1, install the `robot` installation instead of `ROS-Comm` or `Desktop` as described in the blue box.
  - In step 3.2.1, skip all the dependencies but install the [patch] (https://groups.google.com/forum/#!msg/ros-sig-embedded/26XlDtZhyNs/OexZAx6BCBcJ) (scroll down in the thread for instructions on how to apply the patch) linked below `collada-dom-dev`.
 
+- Install the ROS QT tools:  
+ `sudo apt-get install ros-indigo-qt-ros `
 ### Build the workspace ###
 - `cd ~/ACRTUDelft/catkin_ws`
 - `catkin_make`
