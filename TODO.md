@@ -20,3 +20,6 @@ Listed below are some things that you might want to improve, change or add.
 
 - Testing  
  Many nodes are not tested, but should be.
+
+- Improve Travis speeds
+ Travis needs to download and build several dependencies before it can run the tests. Caching these dependencies should improve build times significantly.
