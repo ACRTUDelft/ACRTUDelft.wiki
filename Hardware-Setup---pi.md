@@ -1,6 +1,7 @@
 # Raspberry pi setup #
 
-##*NOTE: This guide does not include the installation of opencv tools and should be updated*##
+> ##*NOTE: The installation of OpenCV is not tested on the actual hardware but should work. The commands for the installation are therefore placed in a quote block like this text is.*##
+
 - download the raspbian [image] (https://www.raspberrypi.org/downloads/raspbian/)
 
 ### Set raspi-config settings and swap size ###
@@ -40,6 +41,9 @@
  - `sudo pip install wiringpi2`
  - test installation using `gpio readall`
 
+> - OpenCV-dev
+>  - `sudo apt-get install libopencv-dev`
+
 ### Install ROS ###
 - Follow the steps for installing ROS [here] (http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi)
  - Use the commands for `Raspbian Jessie`
@@ -47,8 +51,11 @@
  - In step 3.2.1, skip all the dependencies but install the [patch] (https://groups.google.com/forum/#!msg/ros-sig-embedded/26XlDtZhyNs/OexZAx6BCBcJ) (scroll down in the thread for instructions on how to apply the patch) linked below `collada-dom-dev`.
 
 - Install the ROS QT tools:  
- `sudo apt-get install ros-indigo-qt-ros `
+ `sudo apt-get install ros-indigo-qt-ros`
+
+> - Fix all missing dependencies:
+>  - `rosdep install -y --from-paths src --ignore-src --rosdistro indigo`
+
 ### Build the workspace ###
 - `cd ~/ACRTUDelft/catkin_ws`
 - `catkin_make`
-
