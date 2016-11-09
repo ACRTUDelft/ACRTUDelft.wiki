@@ -62,9 +62,9 @@ Message type: [acr_udometer/Udometer]
 - `newRain` = Rain value after the change in mm/h
 
 
-[acr_udometer/Udometer]: ../msg-acr_udometer-udometer
-[acr_msgs/ModuleState]: ../msg-acr_msgs-modulestate
-[acr_msgs/Ultrasonic]: ../msg-acr_msgs-ultrasonic
+[acr_udometer/Udometer]: ../wiki/msg-acr_udometer-udometer
+[acr_msgs/ModuleState]: ../wiki/msg-acr_msgs-modulestate
+[acr_msgs/Ultrasonic]: ../wiki/msg-acr_msgs-ultrasonic
 
 [geometry_msgs/Vector3]: http://docs.ros.org/api/geometry_msgs/html/msg/Vector3.html
 [sensor_msgs/Image]: http://docs.ros.org/api/sensor_msgs/html/msg/Image.html
