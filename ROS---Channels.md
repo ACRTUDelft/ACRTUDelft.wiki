@@ -20,9 +20,9 @@ Sending channels will send data to the hardware (for example to the engines), re
 
 ###<a name="sensor_ultrasonic">sensor_ultrasonic</a>###
 This channel will publish all data measured by the ultrasonic sensors of the robot.  
-Message type: [sensor_msgs/Range]  
-- `radiation_type`: The integer value of the producing sensor as defined in [constants].
-- `range`: The measured range in cm.
+Message type: [acr_msgs/Ultrasonic]  
+- `sensor`: The producing sensor.
+- `range`: A [sensor_msgs/Range] message that contains the measured range in cm.
 
 ###<a name="sensor_camera">sensor_camera</a>###
 This channel will publish the processed data received by the infrared camera.  
@@ -36,9 +36,9 @@ Message type: [std_msgs/Float32]
 
 ###<a name="sensor_module">sensor_module</a>###
 This channel is used to communicate with the modules. This is done by either sending an interaction state to them or receiving the service state from them.  
-Message type: [diagnostic_msgs/KeyValue]
-- `key`: The module sending/receiving the data, notated as 'module:#' where # is the decoding int for the module as specified in [constants].
-- `value`: The int decoding of the state of the module as specified in [constants].
+Message type: [acr_msgs/ModuleState]
+- `module`: The module sending/receiving the data.
+- `state`: The state of the module.
 
 ###<a name="cmd_vel">cmd_vel</a>###
 The channel used to communicate with the engines.  
@@ -56,13 +56,15 @@ Message type: [sensor_msgs/Image]
 
 ###<a name="udometer">udometer<a>###
 This channel publishes when it will start/stop raining.
-Message type: [geometry_msgs/Vector3]  
-- `x` = Current rain in mm/h.
-- `y` = Time until the weather will change.
-- `z` = Rain value after the change in mm/h
+Message type: [acr_udometer/Udometer]  
+- `currentRain` = Current rain in mm/h.
+- `changeTime` = Time until the weather will change.
+- `newRain` = Rain value after the change in mm/h
 
 
-[constants]: ../wiki/ros---constants
+[acr_udometer/Udometer]: ../msg-acr_udometer-udometer
+[acr_msgs/ModuleState]: ../msg-acr_msgs-modulestate
+[acr_msgs/Ultrasonic]: ../msg-acr_msgs-ultrasonic
 
 [geometry_msgs/Vector3]: http://docs.ros.org/api/geometry_msgs/html/msg/Vector3.html
 [sensor_msgs/Image]: http://docs.ros.org/api/sensor_msgs/html/msg/Image.html
