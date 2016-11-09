@@ -1,5 +1,5 @@
 # ROS - Packages #
-The ros nodes for this project are all part of a package containing other nodes with similar uses. The packages in the project and the nodes that they contain are listed below.  
+The ros nodes for this project are all part of a package containing other nodes with similar uses. The packages in the project and the nodes/messages that they contain are listed below.  
 
 ## acr_debug ##
 A package containing nodes that are usefull while debugging the behaviour of the robot, but will not be used in the final product. This package contains nodes for monitoring the state of sensors and the modules, simulating sensor input and moving the turtle.
@@ -42,3 +42,12 @@ A package containing all the nodes that create the behaviour of the robot.
 A package containing a node that can be used for rain forecasting.
 - [udometer] (../wiki/node-udometer)  
   A node that used the Buienradar API to predict the weather
+- [Udometer.msg] (../wiki/msg-acr_udometer-udometer)  
+  A message used for sending the gathered weather data
+
+## acr_msgs ##
+A package containing messages that are used by the robot.
+- [Ultrasonic.msg] (../wiki/msg-acr_msgs-ultrasonic)  
+  A message used for sending ultrasonic sensor data
+- [ModuleState.msg] (../wiki/msg-acr_msgs-modulestate)  
+  A message used for sending module states
