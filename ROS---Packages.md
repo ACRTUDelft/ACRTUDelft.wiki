@@ -37,6 +37,8 @@ A package containing all the nodes that directly communicat with the hardware. A
 A package containing all the nodes that create the behaviour of the robot.
 - [core] (../wiki/node-core)  
   A node for the main behaviour (the state machine) of the robot
+- [cameraToAngle] (../wiki/node-cameraToAngle)  
+  A node that performs the image detection
 
 ## acr_udometer ##
 A package containing a node that can be used for rain forecasting.
