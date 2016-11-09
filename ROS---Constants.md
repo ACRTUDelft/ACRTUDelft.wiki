@@ -1,6 +1,7 @@
 #ROS - Constants#
-In the ros nodes many constants are used to encode and decode the messages sent on various channels. This way they form a simple implementation of an enum. Thiss allows for small messages and maintains readable code. The constans are split into three sub categories: Identity, Status and Settings. Identity constants are used to identify hardware components. Status constants are used in encoding/decoding the states of various subsystems. Settings constants are used to provide a simple way to change the behaviour of the code.  
-Each package/node should have a 'consts.hpp' file containing all the relevant constants and their values.
+In the ros nodes many constants are used to encode and decode the messages sent on various channels. This way they form a simple implementation of an enum. This allows for small messages and maintains readable code. The constans are split into three sub categories: Identity, Status and Settings. Identity constants are used to identify hardware components. Status constants are used in encoding/decoding the states of various subsystems. Settings constants are used to provide a simple way to change the behaviour of the code.  
+The identity and status constants are all part of the message description of the messages they belong to. This is to make sure that all nodes use the same constants for these values and it improves the code structure.
+Each package/node should have a 'settings.hpp' file containing all the relevant settings and their values. Note here that the 'normal' constants are not included in this file, as they are already contained in their corresponding message file.
 
 ##Identity constants##
 **module id's**  
@@ -29,4 +30,10 @@ Each package/node should have a 'consts.hpp' file containing all the relevant co
 | MODULE_INTERACT | 3 | The module interacts with someone |
 
 ## Settings ##
-*TBA*
+| Setting | description | 
+|---------|-------------|
+| ULTRASONIC_MIN_DIST | The minimal distance in cm that the ultrasonic sensors should read |
+| MOVE_SPEED | The movement speed of the robot, 1 is normal speed | 
+| TURN_SPEED | The rotation speed of the robot, 1 is normal speed | 
+| ULTRASONIC_SENSORS | Number of ultrasonic sensors used |
+| MODULES | Number of modules used |
