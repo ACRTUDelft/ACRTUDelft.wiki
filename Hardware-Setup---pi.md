@@ -40,6 +40,8 @@
  - `./build`
  - `sudo pip install wiringpi2`
  - test installation using `gpio readall`
+- Gnome terminal
+ - `sudo apt-get install gnome-terminal`
 
 > - OpenCV-dev
 >  - `sudo apt-get install libopencv-dev`
