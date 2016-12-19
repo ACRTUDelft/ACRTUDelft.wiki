@@ -11,6 +11,7 @@ Listed below are some things that you might want to improve, change or add.
  - Use more sensor data than only distance and PoI
  - Add some non-deterministic (random) aspects in the behavior to make it look less programmed
  - Add tests for the behavior
+ - Possibly switch to the [Smach](http://wiki.ros.org/smach) framework for the state machine
 
 - Improve cameraToAngle node  
  This node 'works' and is in the good-for-now-phase, but to be useful needs some tweaking.
