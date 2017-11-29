@@ -55,8 +55,11 @@
 - Install the ROS QT tools:  
  `sudo apt-get install ros-indigo-qt-ros`
 
-> - Fix all missing dependencies:
->  - `rosdep install -y --from-paths src --ignore-src --rosdistro indigo`
+> - Potential fix for all missing dependencies:
+>  - `rosinstall_generator cv_bridge image_transport turtlesim qt_ros --rosdistro indigo --deps --wet-only --exclude roslisp --tar > indigo-custom_ros.rosinstall`
+>  - `wstool init src indigo-custom_ros.rosinstall`
+>  - `rosdep install --from-paths src --ignore-src --rosdistro indigo -y -r --os=debian:wheezy`
+>  - `catkin_make`
 
 ### Build the workspace ###
 - `cd ~/ACRTUDelft/catkin_ws`
